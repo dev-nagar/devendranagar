@@ -1,0 +1,74 @@
+[
+  {
+    "id": "1",
+    "src": "/assets/videos/reelvideo_data.mp4",
+    "likes": 120,
+    "comments": 45,
+    "shares": 20,
+    "description": "Pixel demo video",
+    "title": "Music-Hub",
+    "time": "Closed at 23:00",
+    "distance": "4.5km",
+    "rating": "4.7"
+  },
+  {
+    "id": "2",
+    "src": "/assets/videos/reelvideo_data.mp4",
+    "likes": 220,
+    "comments": 60,
+    "shares": 15,
+    "description": "Amazing reel",
+    "title": "Music-Hub",
+    "time": "Closed at 23:00",
+    "distance": "4.5km",
+    "rating": "4.7"
+  },
+  {
+    "id": "3",
+    "src": "/assets/videos/reelvideo_data.mp4",
+    "likes": 180,
+    "comments": 35,
+    "shares": 30,
+    "description": "Adventure in wild",
+    "title": "Music-Hub",
+    "time": "Closed at 23:00",
+    "distance": "4.5km",
+    "rating": "4.7"
+  },
+  {
+    "id": "4",
+    "src": "/assets/videos/reelvideo_data.mp4",
+    "likes": 300,
+    "comments": 80,
+    "shares": 50,
+    "description": "Travel video Paris",
+    "title": "Music-Hub",
+    "time": "Closed at 23:00",
+    "distance": "4.5km",
+    "rating": "4.7"
+  },
+  {
+    "id": "5",
+    "src": "/assets/videos/reelvideo_data.mp4",
+    "likes": 90,
+    "comments": 20,
+    "shares": 10,
+    "description": "Nature at its best",
+    "title": "Music-Hub",
+    "time": "Closed at 23:00",
+    "distance": "4.5km",
+    "rating": "4.7"
+  },
+  {
+    "id": "6",
+    "src": "/assets/videos/reelvideo_data.mp4",
+    "likes": 150,
+    "comments": 55,
+    "shares": 25,
+    "description": "City life highlights",
+    "title": "Music-Hub",
+    "time": "Closed at 23:00",
+    "distance": "4.5km",
+    "rating": "4.7"
+  }
+]

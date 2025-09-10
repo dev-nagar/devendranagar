@@ -1,0 +1,74 @@
+{
+  "settingsPage": {
+    "sidebar": {
+      "title": "Settings",
+      "sections": {
+        "manageAccount": {
+          "title": "Manage Account",
+          "options": [
+            { "key": "profile", "label": "Profile" },
+            { "key": "messageBox", "label": "Message box", "notifications": 2 },
+            { "key": "notifications", "label": "Notifications", "alerts": 3 },
+            { "key": "loyaltyCard", "label": "Loyalty card" },
+            { "key": "sponsorship", "label": "Sponsorship" }
+          ]
+        },
+        "accountSettings": {
+          "title": "Account Settings",
+          "options": [
+            { "key": "helpAndSupport", "label": "Help and Support" },
+            { "key": "accessibility", "label": "Accessibility" },
+            { "key": "accountSettings", "label": "Account settings" },
+            { "key": "feedback", "label": "Feedback" },
+            { "key": "paymentMethod", "label": "Payment method" },
+            { "key": "liveChat", "label": "Live Chat" },
+            { "key": "ticketManagement", "label": "Ticket Management" }
+          ]
+        },
+        "otherOptions": {
+          "options": [
+            { "key": "reportProfile", "label": "Report a profile" },
+            { "key": "verifyProfile", "label": "Verify Profile" },
+            { "key": "privacyPolicy", "label": "Privacy Policy" },
+            { "key": "security", "label": "Security" },
+            { "key": "logout", "label": "Log out" }
+          ]
+        }
+      }
+    },
+    "profileSection": {
+      "username": "@themrspederson",
+      "name": "Ella Pederson",
+      "bio": "Writer, Social media manager\nFollow if you are fun!",
+      "friends": 376,
+      "followers": 890,
+      "actions": [
+        { "key": "editProfile", "label": "Edit Profile" },
+        { "key": "shareProfile", "label": "Share Profile" }
+      ],
+      "profileLink": "ellapederson.start.page"
+    },
+    "contentSection": {
+      "posts": [
+        {
+          "image": "/images/hotel4.png",
+          "type": "video",
+          "tags": ["food", "restaurant"],
+          "collaboration": true
+        },
+        {
+          "image": "/images/hotel4.png",
+          "type": "video",
+          "tags": ["fine dining"],
+          "collaboration": false
+        },
+        {
+          "image": "/images/hotel4.png",
+          "type": "video",
+          "tags": ["healthy food"],
+          "collaboration": true
+        }
+      ]
+    }
+  }
+}

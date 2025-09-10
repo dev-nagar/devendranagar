@@ -1,0 +1,367 @@
+.profile-verification {
+  font-size: 14.23px;
+  font-weight: 600;
+  text-align: right;
+}
+
+/* General Notifications Page Styles */
+.notifications {
+  padding: 20px;
+  /* background: #d9d9d930; */
+  margin: 18px;
+  border-radius: 10px;
+  margin-top: 0px;
+}
+
+
+
+.notifications-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+}
+@media (max-width: 768px) {
+  .notifications-header {
+    margin-bottom: 2px;
+  }
+}
+
+.notifications-title {
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.notification-message {
+  font-size: 0.95rem;
+}
+
+.notification-avatar {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+@media (max-width: 576px) {
+  .notifications-title {
+    font-size: 1.25rem;
+  }
+
+  .notification-avatar {
+    width: 45px;
+    height: 45px;
+  }
+
+  .notification-item {
+    align-items: flex-start !important;
+  }
+
+  .notification-content {
+    width: 100%;
+  }
+}
+
+.notifications-inbox {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 36.57px;
+  text-align: end;
+}
+
+.notifications-badge {
+  margin-left: 5px;
+  background-color: #f44336;
+  color: #fff;
+  border-radius: 50%;
+  padding: 2px 8px;
+  font-size: 0.8rem;
+}
+
+.notifications-list {
+  padding: 21px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.notification-item {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+  background-color: rgb(255, 255, 255);
+    /* box-shadow: rgba(0, 0, 0, 0.08) 0px 4px 12px; */
+    border: 1px solid #e4e3e3;
+  margin-bottom: 10px;
+}
+
+/* .notification-item:hover {
+  background-color: #00C29B;
+  color: white;
+  border-radius: 15px;
+  
+} */
+
+
+.notification-avatar {
+  border: 2.52px solid #f8a435;
+  box-shadow: 0px 2.52px 0px 0px #0000001f;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.notification-content {
+  flex: 1;
+  margin-left: 10px;
+}
+
+.notification-number {
+  background: red;
+  color: #fff;
+  border-radius: 50%;
+  padding: 3px 10px;
+  font-size: 0.8rem;
+}
+
+.notification-message {
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 24.38px;
+  text-align: left;
+}
+
+.notification-time {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 21.94px;
+  text-align: left;
+}
+
+/* Notification Details Page Styles */
+.notification-details-container {
+  padding: 20px;
+  max-width: 600px;
+  margin: 20px auto;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.notification-details-container h2 {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+.notification-details-container p {
+  font-size: 1rem;
+  margin: 5px 0;
+}
+
+.notifications-date {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 24.38px;
+  padding-bottom: 10px;
+  padding-left: 10px;
+}
+
+/* Container */
+.sponsorship-container {
+  padding: 20px;
+}
+
+/* Card */
+.sponsorship-card {
+  border: 1px solid #d9d9d9;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  text-align: center;
+}
+
+.sponsorship-boxpadd {
+  padding: 20px;
+}
+
+/* Titles */
+.sponsorship-title {
+  border-bottom: 1px solid #0000002b;
+  line-height: 65px;
+  font-size: 28px;
+  font-weight: 500;
+}
+
+.sponsorship-subtitle {
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 42.67px;
+}
+
+.sponsorship-wallet {
+  display: flex;
+  /* Enables flexbox */
+  flex-direction: column;
+  /* Aligns items vertically */
+  align-items: center;
+  /* Centers content horizontally */
+  justify-content: center;
+  /* Centers content vertically */
+  width: 502px;
+  /* Fixed width */
+  height: 187px;
+  border-radius: 20px;
+  border: 3px solid #00C29B;
+  background: #ffffff;
+  color: #fff;
+  margin: 16px auto;
+  /* Centers the wallet div horizontally in its container */
+}
+
+.sponsorship-wallet-amount {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  border-radius: 0px 0px 20px 20px;
+  background: #00C29B;
+  border: 3px solid #00C29B;
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 59.76px;
+  width: 502px;
+  height: 93px;
+  text-align: center;
+  /* Centers the text inside the amount box */
+}
+
+.sponsorship-wallet h3 {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  width: 315px;
+  height: 93px;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 42.67px;
+}
+
+/* Description */
+.sponsorship-description {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 15px auto;
+  text-align: left;
+  width: 862px;
+  height: 99px;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 27.48px;
+}
+
+/* Details */
+.sponsorship-details p {}
+
+.sponsorship-highlight {
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 30px;
+  color: #00C29B;
+}
+
+.sponsorship-note {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 15px auto;
+  text-align: left;
+  width: 862px;
+  height: 50px;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 27.48px;
+}
+
+.sponsorship-st {
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 30px;
+}
+
+.sponsorship-message {
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 30.48px;
+  text-align: center;
+  padding-top: 40px;
+}
+
+.edit-form {
+  padding: 37px;
+}
+
+/* Default desktop/tablet */
+.edit-form-box {
+  padding: 0 99px;
+}
+
+.edit-profile-btn {
+  width: 300px;
+  max-width: 100%; /* prevents overflow */
+}
+
+/* Tablets (landscape & portrait) */
+@media (max-width: 1024px) {
+  .edit-form-box {
+    padding: 0 40px;
+  }
+
+  .edit-profile-btn {
+    width: 260px;
+  }
+}
+
+/* Mobile devices */
+@media (max-width: 768px) {
+  .edit-form {
+    padding: 20px;
+  }
+
+  .edit-form-box {
+    padding: 0 15px;
+  }
+
+  .edit-profile-btn {
+    width: 100%; /* full width for mobile */
+    max-width: 250px;
+  }
+}
+
+/* Very small screens */
+@media (max-width: 480px) {
+  .edit-form {
+    padding: 10px;
+  }
+
+  .edit-profile-btn {
+    width: 100%;
+    max-width: 220px;
+  }
+}
+.help-center-header {
+  align-items: center;
+}
+
+.help-center-title {
+  font-size: 1.25rem;
+  font-weight: bold;
+}

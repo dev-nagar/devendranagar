@@ -1,0 +1,250 @@
+.service-detail-main-container {
+    max-width: 100vw;
+    height: 100vh;
+    position: relative;
+    margin-left: 30px;
+}
+
+.service-heading>h2 {
+    font-weight: 500;
+
+}
+
+.service-detail-1 {
+    width: 100%;
+    height: auto;
+    background-color: rgb(255, 255, 255);
+    overflow: hidden;
+}
+
+.service-heading {
+    width: 100%;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.service-profile {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.service-profile>img {
+    width: 50px;
+    height: 50px;
+}
+
+.service-profile-text>h4,
+.service-profile-text>h5 {
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.service-profile>button {
+    width: 100px;
+    margin-left: 40px;
+    font-size: 25px;
+    height: 35px;
+    border: 2px solid #00C29B;
+    border-radius: 8px;
+    background-color: white;
+}
+
+/* Service contanct section... */
+
+.service-contact {
+    width: 100%;
+    display: flex;
+    align-items: center;
+
+}
+
+.service-contact-text {
+    margin-right: 60px;
+}
+
+.service-contact-text>h4,
+.service-contact-text>h5 {
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.service-contact>button {
+    width: 100px;
+    margin-left: 15px;
+    font-size: 25px;
+    height: 35px;
+    border: 2px solid #00C29B;
+    border-radius: 8px;
+    background-color: white;
+}
+
+/* service-detail-btns section...*/
+
+.service-detail-btns {
+    margin-top: 20px;
+}
+
+.service-detail-btns>button {
+    width: 220px;
+    height: 50px;
+    background-color: white;
+    border: 2px solid rgb(202, 198, 198);
+    border-radius: 8px;
+    margin-right: 15px;
+    font-size: 25px;
+    font-weight: 500;
+}
+
+.service-detail-btns>button:hover {
+    background-color: #00C29B;
+    color: white;
+}
+
+/* Box -2 css ... */
+
+.service-detail-2{
+    margin-top: 40px;
+    padding-bottom: 10px;
+
+}
+.service-detail-box {
+    width: 95%;
+    height: auto;
+    /* max-height: 22vh; */
+    border-radius: 15px;
+    border: 2px solid rgb(207, 205, 205);
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 10px;
+}
+
+/* Apply 20px font size and 200 font weight to all <p> tags in .service-all-detail */
+.service-all-detail p {
+    font-size: 20px;
+    font-weight: 200;
+}
+
+.service-box-img {
+    width: 20%;
+    padding: 8px;
+}
+
+.service-box-img > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.service-all-detail {
+    margin-top: 20px;
+    margin-left: 20px;
+}
+
+.service-all-detail > h5 {
+    font-size: 30px;
+    font-weight: 500;
+    color: rgba(0, 0, 0, 0.884);
+}
+
+.service-box-time {
+    display: flex; 
+    margin-top: 20px;
+}
+
+.service-box-time >p{
+    margin-right: 30px;
+}
+
+.service-box-location{
+    margin-top: 20px;
+}
+.service-box-location>p>span{
+    display: block;
+    margin-left: 20px;
+}
+/* Adjust layout for smaller screens */
+@media (max-width: 768px) {
+    .service-detail-box {
+        flex-direction: column;
+        align-items: center;
+        padding: 10px;
+        height: auto;
+       max-height: 100vh;
+    }
+
+    
+    .service-box-img {
+        width: 100%;
+        height: auto;
+        margin-bottom: 10px;
+        object-fit: cover;
+    }
+
+    .service-all-detail {
+        margin: 0;
+        text-align: center;
+    }
+     
+    .service-detail-2{
+      padding-bottom: 10px;
+    }
+    .service-box-location > p > span {
+        display: block;
+    }
+
+    /* Center-align .service-box-time content */
+    .service-box-time {
+        display: block; /* Remove flex */
+        text-align: center; /* Center content */
+        margin-top: 10px; /* Optional: add some spacing if needed */
+    }
+
+    .service-box-location>p>span{
+        display: block;
+    }
+
+
+}
+
+@media (max-width: 540px) {
+
+.service-profile>button{
+    width: auto;
+    margin-left: 40px;
+    font-size: 15px;
+    height: auto;
+    border: 2px solid #00C29B;
+    border-radius: 5px;
+    background-color: white;
+    padding: 3px;
+}
+
+.service-profile > img{
+    width: 40px;
+    height: 40px;
+}
+
+.service-profile-text > h4 {
+    font-size: 17px;
+    font-weight: 500;
+}
+.service-profile-text > h5{
+    font-size: 13px;
+}
+.call-icon{
+    font-size: 20px;
+}
+.location-icon{
+    font-size: 20px;
+}
+.service-detail-main-container{
+    margin-left: 10px;
+}
+.service-contact{
+    width: 95%;
+}
+}

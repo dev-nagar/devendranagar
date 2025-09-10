@@ -1,0 +1,7 @@
+// actionTypes.js
+export const REEL_SHARE = "REEL_SHARE";
+export const REEL_SHARE_SUCCESS = "REEL_SHARE_SUCCESS";
+export const REEL_SHARE_FAILURE = "REEL_SHARE_FAILURE";
+export const SHARE_PRODUCT_STORE_IMAGE = "SHARE_PRODUCT_STORE_IMAGE";
+
+

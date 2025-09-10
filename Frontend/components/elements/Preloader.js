@@ -1,0 +1,24 @@
+import React from 'react';
+import { CircularProgress} from "@mui/material";
+const Preloader = () => {
+    return (
+        <>
+            <div id="preloader-active">
+                <div className="preloader d-flex align-items-center justify-content-center">
+                    {/* <div className="preloader-inner position-relative">
+                        <div className="page-loading">
+                            <div className="page-loading-inner">
+                                <div></div>
+                                <div></div>
+                                <div></div>
+                            </div>
+                        </div>
+                    </div> */}
+                     <CircularProgress size={50} sx={{ color: "#00C29B" }} />
+                </div>
+            </div>
+        </>
+    );
+};
+
+export default Preloader;

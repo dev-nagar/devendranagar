@@ -1,0 +1,3 @@
+export const FETCH_ABOUT = "FETCH_ABOUT";
+export const GET_ABOUT_SUCCESS = "GET_ABOUT_SUCCESS";
+export const GET_ABOUT_FAILURE = "GET_ABOUT_FAILURE";

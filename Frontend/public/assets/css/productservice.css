@@ -1,0 +1,671 @@
+.delivery-main-container {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  gap: 25px;
+  padding-top: 50px;
+  padding-left: 40px;
+}
+
+.play-icon-container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  cursor: pointer;
+}
+
+.play-icon {
+  font-size: 3rem;
+  /* Size of the play icon */
+  color: white;
+  /* Color of the play icon */
+  font-size: 100px;
+  /* border-radius: 50%;  */
+  padding: 20px;
+  /* Padding around the icon */
+}
+
+
+.reel-video {
+  width: 34%;
+  height: 100%;
+  overflow: hidden;
+  position: fixed;
+  top: 0;
+  /* Stick to the top of the viewport */
+  left: 0;
+  /* Adjust this to place it where you want on the screen */
+  z-index: 10;
+}
+
+.reel-video video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.video-up-down-logo {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  color: rgb(245, 245, 245);
+  font-size: 50px;
+  opacity: 0.7;
+  cursor: pointer;
+}
+
+.reel-video-heading {
+  width: auto;
+  height: auto;
+  /* Set height to auto to fit content */
+  position: absolute;
+  display: flex;
+  align-items: center;
+  /* Center items vertically */
+  top: 60px;
+  left: 10px;
+  z-index: 1000;
+  gap: 10px;
+  /* Space between logo and text */
+}
+
+.video-container {
+  position: relative;
+  width: 600px;
+}
+
+.custom-video {
+  width: 100%;
+  height: auto;
+  outline: none;
+  /* Remove default outline */
+  background-color: transparent;
+}
+
+/* Container for the progress bar */
+.progress-bar-container {
+  position: absolute;
+  top: 20px;
+  /* Position above the mute button */
+  left: 30px;
+  /* Space from the left */
+  right: 30px;
+  /* Space from the right */
+  height: 8px;
+  background-color: rgba(255, 255, 255, 0.411);
+  /* Semi-transparent white for the unfilled part */
+  border-radius: 20px;
+  /* Border-radius for the container */
+  cursor: pointer;
+  z-index: 5;
+  /* Ensure it's above the video but below the button */
+  overflow: hidden;
+  /* This keeps the border-radius for the progress bar */
+}
+
+/* Filled progress bar */
+.progress-bar {
+  height: 100%;
+  background-color: white !important;
+  /* Change the filled part to white */
+  border-radius: 20px;
+  /* This ensures the progress bar keeps the rounded edges */
+  transition: width 0.2s ease;
+  /* Smooth transition for the progress fill */
+}
+
+.selctdatefield {
+  border: 1px solid #00C29B;
+  border-radius: 10px;
+  height: 44px;
+  width: 50%;
+  padding: 10px;
+}
+
+.mute-button {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  /* Position it on the bottom right corner */
+  background: none;
+  /* Remove the background */
+  border: none;
+  /* Remove the border */
+  padding: 0;
+  /* Remove padding */
+  cursor: pointer;
+  border-radius: 5px;
+  /* Keep if you want rounded corners, but optional */
+  z-index: 10;
+  /* Ensure it appears above the video */
+  color: white;
+}
+
+
+
+.mute-button-icon {
+  font-size: 30px;
+}
+
+.reel-video-heading-logo {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  /* background-color: rgb(255, 188, 3); */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.reel-detail {
+  width: 100%;
+  height: auto;
+}
+
+
+.reel-detail-1 {
+  width: 100%;
+  height: 300px;
+  position: relative;
+}
+
+.detail-image {
+  width: 100%;
+  height: 100%;
+}
+
+.detail-logo-1 {
+  position: absolute;
+  bottom: -40px;
+  left: 17%;
+  transform: translateX(-50%);
+  width: 70px;
+  height: 70px;
+  border: 2px solid #00C29B;
+  border-radius: 8px;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.radiusbtncolor {
+  border: 1px solid #00C29B;
+  border-radius: 10px;
+  padding: 7px 44px 7px 44px;
+  height: 35px;
+  cursor: pointer;
+}
+
+.radiusbtncolor:hover {
+  /* background-color: #00C29B; */
+}
+
+.displayflx {
+  display: flex;
+  height: 35px;
+  gap: 24px;
+}
+
+.detail-logo-2 {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  /* background-color: rgb(255, 188, 3); */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+/* Box 2 Fresco Night... */
+
+.reel-detail-2 {
+  width: 100%;
+  height: 178px;
+  margin-top: 35px;
+  overflow: hidden;
+  border-bottom: 1px solid #0000002B;
+  margin-left: 10px;
+}
+
+.reel-detail-2-heading {
+  margin-bottom: -10px;
+}
+
+.rate {
+  display: inline-flex;
+  padding-left: 61px;
+  /* Align stars in a row */
+}
+
+.full-star {
+  color: #ffee00;
+  /* Color for full stars */
+  font-size: 30px;
+  /* Size for stars */
+}
+
+.half-star {
+  color: #ffee00;
+  /* Fallback color for half-star */
+  opacity: 0.5;
+  /* Make it look like a half star */
+  font-size: 30px;
+  /* Size for stars */
+  display: inline-block;
+}
+
+.empty-star {
+  color: #ccc;
+  /* Color for empty stars */
+  font-size: 30px;
+  /* Size for stars */
+}
+
+.delivery-detail {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  text-align: center;
+  padding-top: 0px;
+  gap: 20px;
+}
+
+.delivery-detail>p {
+  font-weight: 400;
+  font-size: 20px;
+}
+
+.delivery-detail-logo {
+  font-size: 25px;
+  margin-bottom: 4px;
+}
+
+.reel-detail-2-2>div>p:hover {
+  background-color: #00C29B;
+  color: white;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+.dislydata {
+  display: flex;
+  gap: 30px;
+}
+
+.radiusborderpadd:hover {
+  background-color: #00C29B;
+}
+
+.radiusborderpadd {
+  border: 1px solid #00C29B;
+  border-radius: 10px;
+  padding: 7px 44px 7px 44px;
+  height: 35px;
+  margin-right: 30px;
+
+}
+
+.delivery-detail-btns {
+  display: flex;
+  gap: 40px;
+}
+
+.delivery-detail-btns button {
+  width: auto;
+  height: 30px;
+  background: none;
+  border: none;
+  color: black;
+  cursor: pointer;
+  font-size: 20px;
+  outline: none;
+  margin-right: 10px;
+}
+
+.delivery-detail-btns button:hover,
+.delivery-detail-btns button:active,
+.delivery-detail-btns button:focus {
+  background-color: #00C29B;
+  /* color: white; */
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+.checkflex {
+  display: flex;
+}
+
+.searchwidtheight {
+  width: 98%;
+  display: flex;
+}
+
+.paddradiusboder {
+  width: 100%;
+  height: 44px;
+  border-radius: 10px;
+  padding: 10px;
+  border: 1px solid #00C29B;
+}
+
+/* product service page*/
+.product-service-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.residence-box {
+  width: 70%;
+}
+
+.tabs-container {
+  display: flex;
+  /* justify-content: space-around; */
+  margin-bottom: 20px;
+}
+
+.tab {
+  flex: 1;
+  padding: 10px;
+  text-align: center;
+  border: 1px solid #ccc;
+  cursor: pointer;
+  background-color: #f9f9f9;
+}
+
+.tab.active {
+  background-color: #00cc66;
+  color: white;
+}
+
+.date-selection {
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+}
+
+.date-input {
+  border: 1px solid #00cc66;
+  padding: 5px;
+  margin-right: 10px;
+  width: 54%;
+  border-radius: 6px;
+}
+
+.date-label {
+  font-size: 14px;
+}
+
+.checkbox-container {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.checkbox-container span {
+  margin-right: 20px;
+  font-size: 14px;
+}
+
+.search-bar {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+.search-input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #00C29B;
+  border-radius: 10px;
+}
+
+.search-button {
+  padding: 10px;
+  border: 1px solid #ccc;
+  background-color: #00cc66;
+  color: white;
+  cursor: pointer;
+  border-radius: 0 4px 4px 0;
+}
+
+.promotions-section {
+  margin-top: 20px;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.product-card {
+  border: 1px solid #ccc;
+  padding: 10px;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.product-image img {
+  width: 100%;
+  height: auto;
+}
+
+.product-details {
+  margin: 10px 0;
+}
+
+.product-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.product-price {
+  font-weight: bold;
+}
+
+.product-discount {
+  color: #00cc66;
+  font-size: 12px;
+}
+
+.add-icon {
+  color: #00cc66;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* Box 5 btns detail css below ... */
+
+.reel-detail-3 {
+  width: 100%;
+  height: 50%;
+  margin-top: 15px;
+}
+
+
+.btns-details {
+  padding-right: 20px;
+  margin-top: 10px;
+}
+
+.btns-heading {
+  font-weight: 500;
+  margin-left: 0px;
+}
+
+.btns-details-1 {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  padding: 10px;
+  border: 1px solid #00C29B;
+  width: 100%;
+  height: 13vh;
+  border-radius: 10px;
+  margin-bottom: 8px;
+  margin-left: 0px;
+  border: 2px solid #00C29B;
+}
+
+
+.btns-details-1-text {
+  display: block;
+  font-size: 15px;
+}
+
+.btns-details-1-icon {
+  font-size: 24px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btns-details-1-price-tag {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  font-size: 15px;
+  margin: 0;
+}
+
+.div-allignment {
+  height: 1vh;
+}
+
+@media (max-width: 1300px) {
+  .delivery-main-container {
+    display: block;
+  }
+
+  .reel-video {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    position: relative;
+  }
+
+  .reel-video video {
+    object-fit: cover;
+  }
+
+  .reel-detail {
+    width: 100%;
+    height: auto;
+    margin-left: 0%;
+
+  }
+
+  .btns-details-1 {
+    margin-left: 0px;
+  }
+
+
+  .reel-detail-2 {
+    height: auto;
+  }
+
+  .btns-heading {
+    margin-left: 10px;
+  }
+}
+
+@media (max-width: 800px) {
+  .reel-detail {
+    padding-top: 10px;
+  }
+
+  .reel-video {
+    width: 100%;
+    height: 60%;
+  }
+
+  .delivery-detail-btns {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  .products-grid {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 10px;
+  }
+
+  .delivery-main-container {
+    position: relative;
+  }
+
+  .delivery-detail>h5 {
+    font-size: 15px;
+  }
+
+  .btns-heading {
+    margin-left: 10px;
+  }
+
+  .reel-detail-2 {
+    height: auto;
+    margin-top: 35px;
+    overflow: hidden;
+    box-shadow: 0px 4px 2px 0px rgba(0, 0, 0, 0.1);
+  }
+
+  .delivery-detail-btns button {
+    font-size: 15px;
+  }
+
+  .reel-detail-2-heading {
+    margin-bottom: -10px;
+  }
+
+  .delivery-detail {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    text-align: center;
+    padding-top: 10px;
+    padding-bottom: 5px;
+    gap: 10px;
+
+  }
+
+  .delivery-detail>p {
+    font-weight: 300;
+    font-size: 15px;
+  }
+
+  .delivery-detail-logo {
+    font-size: 20px;
+    margin-bottom: 4px;
+  }
+
+  .delivery-detail-btns button {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 800px) {
+
+  .delivery-detail {
+    box-shadow: 0px 4px 2px 0px rgba(0, 0, 0, 0.1);
+  }
+
+}
+
+@media (max-width: 1660px) {
+
+  .detail-image {
+    margin-left: 0px;
+  }
+}
+
+

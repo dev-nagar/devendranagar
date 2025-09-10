@@ -1,0 +1,621 @@
+.Styleheading {
+  /* font-family: "Montserrat"; */
+  font-family: 'Montserrat', 'Noto Sans', sans-serif !important;
+  line-height: 48.76px;
+  text-align: left;
+  text-decoration-skip-ink: none;
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.Styleheading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 120px;
+}
+
+.cardCont {
+  display: flex;
+  flex-wrap: wrap;
+  /* Allows wrapping to the next row */
+  gap: 20px;
+  padding: 40px 0px 40px 60px;
+  justify-content: left;
+}
+
+.BurgerCardd {
+  display: flex;
+  width: 535px;
+  /* Two cards per row */
+  border: 4.32px solid #00C29B;
+  border-radius: 28.81;
+  height: 188px;
+  border-radius: 30.7px;
+}
+
+.BurgerCarddd {
+  width: 535px;
+  height: 218px;
+  border: 4.32px solid #00C29B;
+  display: flex;
+  border-radius: 28.81px;
+}
+
+.styleBurgerh3 {
+  margin-left: 10px;
+  margin-top: 30px;
+  font-family: Montserrat;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 35.13px;
+}
+
+.slider-container {
+  -webkit-appearance: none;
+  /* Remove default appearance on Webkit browsers */
+  appearance: none;
+  width: 243.48px;
+  height: 8.64px;
+  border-radius: 28.81px 0px 0px 0px;
+  opacity: 0px;
+  margin-right: 20px;
+  border-radius: 5px;
+  /* Optional: Make the slider track rounded */
+  outline: none;
+}
+
+.slider-container::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  /* Remove default appearance */
+  appearance: none;
+  width: 20px;
+  /* Size of the slider thumb */
+  height: 20px;
+  /* Size of the slider thumb */
+  background: #00C29B;
+  /* Set color for the thumb */
+  border-radius: 50%;
+  /* Make the thumb circular */
+  cursor: pointer;
+  /* Change cursor to pointer */
+}
+
+.LoyalBar {
+  -webkit-appearance: none;
+  /* Remove default appearance on Webkit browsers */
+  appearance: none;
+  width: 352px;
+  height: 12px;
+  gap: 5px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.LoyalBar::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  /* Remove default appearance */
+  appearance: none;
+  width: 20px;
+  /* Size of the slider thumb */
+  height: 20px;
+  /* Size of the slider thumb */
+  background: #00C29B;
+  /* Set color for the thumb */
+  border-radius: 50%;
+  /* Make the thumb circular */
+  cursor: pointer;
+  /* Change cursor to pointer */
+}
+
+.ProgressCont {
+  margin-top: 25px;
+  margin-right: 5px;
+}
+
+.stylebarPoints {
+  font-family: Montserrat;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.styleimg {
+  color: transparent;
+  width: 219px;
+  height: 181px;
+  top: 299px;
+  left: 488px;
+  gap: 0px;
+  border-radius: 28.81px 0px 100.85px 28.81px;
+  opacity: 1px;
+}
+
+.mainContainer {
+  padding-bottom: 30px;
+  padding-top: 50px;
+  height: 100%;
+  width: 100%;
+}
+
+.mainHeadingg {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  font-family: Montserrat;
+  font-size: 40px;
+  font-weight: 600;
+  /* line-height: 38.76px; */
+  line-height: 76.76px;
+  color: #000000;
+}
+
+.styleQRContent {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 30px;
+  flex-direction: column;
+}
+
+.styleeHeadiing {
+  font-family: Montserrat;
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 42.48px;
+  color: #000000;
+}
+
+.styleQRCont {
+  height: 208px;
+  width: 230px;
+  border: 5px solid #00C29B;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-items: center;
+  align-items: center;
+  justify-content: center;
+  border-radius: 30px;
+}
+
+.rangebox {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 2px;
+  font-size: 12px;
+  color: #000000;
+  font-weight: 700;
+  gap:34px
+}
+
+.stylebpoint {
+  font-family: Montserrat;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.barrrCont {
+  margin-top: 10px;
+}
+
+.Cardboxx {
+  width: 164px;
+  height: 179px;
+  gap: 0px;
+  border-radius: 15px;
+  border: 3px solid #00C29B;
+  opacity: 0px;
+  transition: filter 0.3s ease;
+}
+
+.Cardboxx.blurred {
+  filter: blur(1px);
+  pointer-events: none;
+  background: #ffffff;
+  border: 1px solid #00000033;
+}
+
+.cardconttt {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  margin-top: 24px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  /* 3 cards per row */
+  gap: 20px;
+  /* Adjust the gap between cards */
+}
+
+.imageeConnt {
+  width: 132px;
+  height: 84px;
+  border-radius: 20px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.Stylecoca {
+  font-family: Montserrat;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 24.38px;
+  color: #000000;
+}
+
+.stylecocaPoints {
+  font-family: Montserrat;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 24.38px;
+  color: #000000;
+}
+
+.Foodconnt {
+  margin-top: 28px;
+  display: flex;
+  flex-direction: column;
+  margin-left: 9px;
+}
+
+.ContenttBoxx {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.iconnContt {
+  margin-top: 43px;
+  margin-right: 10px;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 3px solid #00C29B;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: filter 0.3s ease;
+}
+
+.iconnContt.dig {
+  border: 1px solid #00000033;
+}
+
+.messagePage,
+.chatBoxCont {
+  transition: width 0.3s ease;
+}
+
+.stylePluss {
+  width: 22px;
+  height: 22px;
+}
+
+.StyleLoyalimg {
+  object-fit: contain;
+  height: 84px;
+  width: 132px;
+  border-radius: 20px;
+}
+
+.chatBoxCont {
+  width: 30%;
+  height: 839px;
+  overflow: auto;
+  overflow-y: auto;
+  /* Enable vertical scrolling */
+  overflow-x: hidden;
+  /* Disable horizontal scrolling */
+}
+
+.chatBoxCont::-webkit-scrollbar {
+  display: none;
+  /* For Chrome, Safari, and newer versions of Edge */
+}
+
+.chatBox {
+  display: flex;
+  padding: 20px;
+  gap: 20px;
+  height: 119px;
+  width: 471px;
+}
+
+.headiingcontt {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 350px;
+  padding: 15px;
+}
+
+.styleh1 {
+  font-family: Montserrat;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.stylemarc {
+  font-family: Montserrat;
+  font-size: 23px;
+  font-weight: 500;
+}
+
+.stylPara {
+  font-family: Montserrat;
+  font-size: 22px;
+  font-weight: 500;
+  color: #00000066;
+}
+
+.messagePage {
+  border-left: 1px solid #00000033;
+  width: 54%;
+  /* background-color: #cbecec40; */
+  margin-right: -73px;
+  display: flex;
+  flex-direction: column;
+  height: 87vh;
+}
+
+.MsgCont {
+  padding-top: 52px;
+  display: flex;
+  margin-top: -27 !important;
+  width: 100%;
+  height: 800px;
+  position: fixed;
+  padding-bottom: 33px;
+}
+
+.chatheader {
+  width: 100%;
+  height: 82px;
+  background-color: #d9d9d9;
+}
+
+.stylchatheaderImg {
+  width: 60px;
+  height: 60px;
+  border-radius: 39px;
+}
+
+.stylChatt {
+  width: 93.18px;
+  height: 53.08px;
+  background-color: #ffffff;
+  margin-top: 11px;
+  margin-left: 44px;
+  text-align: center;
+  padding-top: 10px;
+}
+
+.stylChatt2 {
+  width: 95.33px;
+  height: 47.59px;
+  background-color: #0000005e;
+  margin-top: 11px;
+  margin-left: 44px;
+  text-align: center;
+  padding-top: 10px;
+  margin-left: 80%;
+}
+
+.stylSendingmsgCont {
+  margin-bottom: 20px;
+  padding: 8px 8px 8px 20px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-right: 32px;
+}
+
+.stylgalryPlus {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background-color: #00000036;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stylgalryPlus:hover {
+  background-color: #9c8d8d;
+}
+
+.stylsendmsgg {
+  width: 649px;
+  height: 65px;
+  background-color: #00000036;
+  border-radius: 40px;
+  border: none;
+  padding: 20px;
+  font-size: 27px;
+}
+
+.stylsendmsgg::placeholder {
+  color: #ffffff;
+}
+
+.stylMessagesWrapper {
+  flex: 1;
+  overflow-y: auto;
+  /* Enable scrolling when content ove@mediarflows */
+  padding: 10px;
+}
+
+.stylQRPAra {
+  font-family: Montserrat;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+@media (min-width: 360px) and (max-width: 430px) {
+  .cardconttt {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+
+@media screen and (max-width: 425px) {
+  .cardconttt {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
+
+@media screen and (max-width: 425px) {
+  .LoyalBar {
+    width: 263px;
+  }
+}
+
+@media (min-width: 1100px) and (max-width: 1500px) {
+  .mainContainer {
+    padding-bottom: 30px;
+    padding-top: 50px;
+  }
+
+  .messagePage {
+    padding-top: 57px;
+    border-left: 1px solid #00000033;
+    width: 51%;
+    height: 850px;
+    /* background-color: #cbecec40; */
+    margin-right: 0px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .MsgCont {
+    padding-left: 27px;
+  }
+
+  .chatBoxCont {
+    padding-top: 55px;
+  }
+
+  .cardCont {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 40px 0px 40px 22px;
+    grid-template-columns: repeat(2, 1fr) !important;
+    justify-content: center;
+  }
+}
+
+@media (min-width: 1600px) and (max-width: 1920px) {
+  .mainContainer {
+    padding-bottom: 30px;
+    padding-top: 50px;
+  }
+
+  .cardCont {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 40px 0px 40px 0px;
+    grid-template-columns: repeat(2, 1fr) !important;
+    justify-content: center;
+  }
+}
+
+@media (min-width: 2000px) and (max-width: 2560px) {
+  .cardCont {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 40px 220px 40px 262px;
+    justify-content: center;
+  }
+}
+
+@media (min-width: 320px) and (max-width: 560px) {
+  .styleBurgerh3 {
+    margin-left: 0px;
+    font-size: 16px;
+  }
+
+  .cardWrapper {
+    width: 400px;
+  }
+
+  .burgercontent {
+    margin-left: 16px !important;
+    width: 200px;
+  }
+
+  .BurgerCardd {
+    display: flex;
+    width: 380px;
+  }
+
+  .slider-container {
+    width: 178px;
+  }
+
+  .rangebox {
+    width: 182px;
+  }
+}
+
+@media (min-width: 320px) and (max-width: 800px) {
+  .messagePage {
+    width: 100%;
+  }
+
+  .chatBoxCont {
+    width: 100%;
+  }
+
+  .MsgCont {
+    padding-top: 52px;
+    display: flex;
+    margin-top: -27 !important;
+    width: 100%;
+    height: 800px;
+    position: fixed;
+    padding-bottom: 33px;
+    flex-direction: column;
+  }
+
+  .cardCont {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 40px 0px 40px 0px;
+    justify-content: center;
+  }
+}
+
+.StyleheadingCont {
+  padding-top: 15px;
+}
+
+.burgercontent {
+  margin-left: 7px;
+}
+
+
+
+
+.custom-select {
+  appearance: none;
+  border: 1px solid #ccc;
+  padding: 0.75rem 1rem;
+  border-radius: 10px;
+  background-color: #fff;
+  font-size: 16px;
+  transition: border-color 0.3s ease;
+}
+
+.custom-select:hover {
+  border-color: #00C29B;
+  cursor: pointer;
+}

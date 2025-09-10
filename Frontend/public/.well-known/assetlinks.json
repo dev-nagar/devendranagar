@@ -1,0 +1,9 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.marketplace.users",
+    "sha256_cert_fingerprints":
+    ["04:1E:DC:C5:C0:80:EA:46:E4:61:C2:EA:A9:46:05:EB:15:4D:05:1B:14:B5:BD:D7:30:94:7E:FF:89:04:39:40"]
+  }
+}]

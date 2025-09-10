@@ -1,0 +1,393 @@
+/* Container for the entire component */
+.order-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Heading section */
+.order-heading h1 {
+  line-height: 40.76px;
+  text-align: center;
+  font-weight: 600;
+  font-size: 25px;
+}
+
+.order-heading p {
+  text-align: center;
+  font-weight: 500;
+  font-size: 17px;
+  line-height: 22.48px;
+  color: #00000078;
+}
+
+/* Card container */
+.order-card-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+/* Individual card */
+.order-card {
+  display: block;
+  background: #fff;
+  border: 2px solid #22b973;
+  border-radius: 10px;
+  width: 300px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.order-card-image {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+  margin-bottom: 15px;
+  padding: 16.78px 22.72px 16.78px 26.46px;
+}
+
+/* Card title */
+.order-card-title {
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 19.5px;
+  text-align: left;
+}
+
+/* Card description */
+.order-card-description {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 17.63px;
+  text-align: left;
+  color: #fff;
+}
+
+.order-orderbgbox {
+  padding: 10px;
+  background: #00C29B;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .order-card-container {
+    align-items: center;
+  }
+}
+
+/* Scoped Styles for On-Site Section */
+.onsite-container {
+  padding: 2rem;
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.onsite-title {
+  font-size: 40px;
+  font-weight: 600;
+  line-height: 48.76px;
+  text-align: center;
+}
+
+.onsite-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 3px solid #22b973;
+  border-radius: 10px;
+  padding: 1rem;
+  margin-bottom: 2rem;
+  cursor: pointer;
+}
+
+.onsite-text {
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 30.01px;
+  text-align: left;
+  color: #22b973;
+}
+
+.onsite-arrow {
+  font-size: 4.5rem;
+  font-weight: bold;
+  color: #00C29B;
+  margin-top: -27px;
+}
+
+.onsite-option {
+  display: flex;
+  align-items: flex-start;
+  border: 3px solid #22b973;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 2rem;
+}
+
+.onsite-option-text {
+  text-align: left;
+  max-width: 100%;
+}
+
+.onsite-option-title {
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 39.01px;
+  text-align: left;
+
+  margin: 0 0 0.5rem;
+  color: #22b973;
+}
+
+.onsite-option-description {
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 26.57px;
+  text-align: left;
+  color: #22b973;
+}
+
+.onsite-checkbox {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.box-reservation {
+  padding: 50px;
+}
+
+.reservation-head {
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 48.76px;
+  text-align: center;
+}
+
+.reservation-heading {
+  font-size: 24.4px;
+  font-weight: 600;
+  line-height: 48.5px;
+  text-align: left;
+}
+
+.reservation-paragraph {
+  color: #5c5c5c;
+  font-size: 17.92px;
+  font-weight: 500;
+  line-height: 24.6px;
+  text-align: left;
+}
+
+.reservation-form-group {
+  margin-bottom: 20px;
+}
+
+@media (max-width: 768px) {
+  .reservation-paragraph {
+    text-align: center;
+  }
+
+  .box-reservation {
+    padding: 10px;
+  }
+
+  .reservation-heading {
+    text-align: center;
+  }
+}
+
+.orderdetail-item {
+  display: flex;
+  justify-content: space-between;
+}
+
+.orderdetail-progress-labels {
+  font-size: 18.5px;
+  font-weight: 500;
+  line-height: 26.21px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.orderdetail-order-number {
+  font-size: 22.85px;
+  font-weight: 500;
+  line-height: 30.3px;
+  text-align: center;
+}
+
+.orderdetail-status {
+  font-size: 29.39px;
+  font-weight: 500;
+  line-height: 49.71px;
+  text-align: center;
+  color: #00C29B;
+}
+
+.orderdetail-subtitle {
+  font-size: 29.39px;
+  font-weight: 500;
+  line-height: 44.78px;
+  text-align: center;
+}
+
+.orderdetail-title {
+  font-size: 40px;
+  font-weight: 600;
+  line-height: 48.76px;
+  text-align: center;
+}
+
+.orderdetail-container {
+  font-family: "Arial", sans-serif;
+  padding: 6.5rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.orderdetail-header {
+  text-align: center;
+}
+
+.orderdetail-header h1 {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.orderdetail-header p {
+  margin: 0.5rem 0;
+}
+
+.orderdetail-header .status {
+  color: #00C29B;
+  font-weight: bold;
+}
+
+.orderdetail-header .order-number {
+  font-size: 1rem;
+  color: #888;
+}
+
+.orderdetail-progress-bar {
+  border: 1.43px solid #00C29B;
+  width: 536px;
+  height: 129.08px;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.orderdetail-progress-bar h4 {
+  font-size: 18.5px;
+  font-weight: 500;
+  line-height: 26.21px;
+  text-align: left;
+  margin-bottom: 1rem;
+}
+
+.orderdetail-progress-bar input[type="range"] {
+  border-radius: 21.5px;
+  -webkit-appearance: none;
+  width: 100%;
+  height: 22.23px;
+  background-color: #d9d9d9;
+  outline: none;
+  transition: background 0.3s;
+}
+
+.orderdetail-progress-bar input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background-color: #00C29B;
+  cursor: pointer;
+}
+
+.orderdetail-progress-bar .labels {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 0.5rem;
+}
+
+.orderdetail-progress-bar .labels span {
+  font-size: 0.875rem;
+  color: #888;
+}
+
+.orderdetail-progress-bar .labels span.active {
+  color: #00C29B;
+  font-weight: bold;
+}
+
+.orderdetail-order-list {
+  margin-top: 2rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@media (min-width: 768px) {
+  .orderdetail-order-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.orderdetail-order-card {
+  display: flex;
+  align-items: center;
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #fff;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.orderdetail-order-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.orderdetail-order-card img {
+  width: 80px;
+  height: 80px;
+  border-radius: 8px;
+}
+
+.orderdetail-order-card-details {
+  margin-left: 1rem;
+}
+
+.orderdetail-order-card-details h5 {
+  font-size: 1rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.orderdetail-order-card-details p {
+  font-size: 0.875rem;
+  color: #888;
+}
+
+.orderdetail-order-card .quantity {
+  margin-left: auto;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.payment-method-type-page .form-control-paymnet {
+  padding: 12px; 
+  border: 1.07px solid #00C29B;
+  border-radius: 15px;
+  box-shadow: none;
+  background-color: white;
+  width: 400px;
+}

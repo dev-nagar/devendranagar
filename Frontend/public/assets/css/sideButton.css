@@ -1,0 +1,41 @@
+.slideicons {
+    width: 35px;
+  }
+  .TabButtons-slide-tab {
+    padding-bottom: 0px;
+  }
+  .tabs-box {
+    gap: 0px;
+    justify-content: center;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    transition: smooth;
+  }
+  .sidetab-button {
+    width: 100%;
+    padding: 10px;
+    text-align: left;
+    margin-bottom: 5px;
+
+    align-items: center;
+    display: flex;
+    gap: 20px;
+    background-color: #ffffff;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    color: black;
+  }
+  .sidetab-button.active {
+    color: #00C29B;
+  }
+  .sidetab-content {
+    margin-top: 20px;
+    font-size: 18px;
+  }
+  
+
+  

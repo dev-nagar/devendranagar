@@ -1,0 +1,282 @@
+.sidebarContainer {
+  width: 370px;
+  background: #fff;
+  padding: 20px;
+  border-right: 1px solid #ddd;
+  height: 100vh;
+}
+
+.sidebarTitle {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 0px;
+  text-align: left;
+  /* padding-left: 29px; */
+}
+
+.sidebarSection {
+  margin-bottom: 0px;
+  /* padding-left: 30px; */
+}
+
+.sidebarHeading {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 0px;
+  margin-left: 20px;
+}
+
+.sidebarList {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebarList li {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+.sidebarListselected{
+  border-left: 4px solid #00C29B;
+}
+.ListItemIconUser{
+  min-width: 45px!important
+}
+.sidebarIcon {
+  font-size: 20px;
+  margin-right: 10px;
+  color: #555;
+}
+
+.new-css-sidebar .sidebarTitle {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    line-height: 56px;
+}
+.new-css-sidebar  .sidebarList li {
+  margin-bottom: 0px !important;
+  padding-top: 5px!important;
+  padding-bottom: 5px!important;
+}
+.new-css-sidebar .ListItemText{
+  font-size: 18px!important;
+}
+.sidebarList li a {
+  margin: 0;
+  font-family: 'Montserrat', 'Noto Sans', sans-serif !important;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0.00938em;
+  color: black;
+  font-size: 18px;
+}
+.sidebarList p {
+  margin: 0;
+  font-family: 'Montserrat', 'Noto Sans', sans-serif !important;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0.00938em;
+  color: black;
+  font-size: 18px;
+}
+
+.sidebarList li a:hover {
+  color: #00C29B;
+}
+
+.logoutItem {
+  color: red;
+  font-weight: bold;
+}
+
+.dangers {
+  margin-left: -18px;
+  margin-top: -24px;
+  background: #ff2d30;
+  color: black;
+}
+/* use user web sidbar */
+.sidebar-user-web {
+  padding-bottom: 450px;
+}
+
+.sidebar-user-web .ul-content {
+  padding-top: 5px;
+  padding-left: 5px;
+}
+.sidebar-user-web .ul-content .manage-account-sidebar{
+  font-size: 20px;
+  font-weight: 700;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  margin-left: 10px;
+}
+
+.sidebar-user-web .ul-content .manage-orders-sidebar{
+  font-size: 20px;
+  font-weight: 700;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  margin-left: 10px;
+}
+.sidebar-user-web .ul-content .account-settings-sidebar{
+  font-size: 20px;
+  font-weight: 700;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  margin-left: 10px;
+}
+
+@media (max-width: 768px) {
+  .sidebar-user-web .ul-content .manage-account-sidebar{
+    font-size: 16px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+  .sidebar-user-web .ul-content .manage-orders-sidebar{
+    font-size: 16px;
+    margin-top: 8px;
+    margin-bottom: 8px;
+  }
+  .sidebar-user-web .ul-content .account-settings-sidebar{
+    font-size: 16px;
+    margin-top: 8px;
+    margin-bottom: 8px;
+  }
+ 
+}
+
+.sidebar-user-web .active-tab-selected {
+  background-color: #00C29B26;
+  color: #090909;
+}
+.sidebar-user-web ul a:hover {
+  background-color: #00C29B26;
+  border-top-right-radius: 12px;
+  border-bottom-right-radius: 12px;
+ }
+ .sidebar-user-web ul .not-active-tab-selected:hover {
+  background-color: #00C29B26;
+  border-top-right-radius: 12px;
+  border-bottom-right-radius: 12px;
+ }
+ .sidebar-user-web ul .active-tab-selected {
+  margin-bottom: 2px;
+  margin-top: 2px;
+  cursor: pointer;
+  color: #090909;
+  border-top-right-radius: 12px;
+  border-bottom-right-radius: 12px;
+ }
+ .sidebar-user-web ul .not-active-tab-selected {
+  margin-bottom: 2px;
+  margin-top: 2px;
+  cursor: pointer;
+  color: #090909;
+ }
+
+.sidebar-user-web .not-active-tab-selected .list-item-text{
+  color: #090909;
+}
+
+.sidebar-user-web .list-item-icone{
+ min-width: 35px;
+
+}
+.sidebar-user-web .active-tab-selected .list-item-icone{
+  color: #00C29B;
+}
+.sidebar-user-web .active-tab-selected .list-item-text{
+  color: #00C29B;
+}
+.sidebar-user-web .not-active-tab-selected .list-item-icone{
+  color: #090909;
+}
+@media (max-width: 768px) {
+  .sidebar-user-web ul .not-active-tab-selected {
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+  .sidebar-user-web ul .active-tab-selected {
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+}
+
+/* @media (max-width: 768px) {
+  .sidebar-user-web .ul-content {
+    padding-top: 0px;
+    padding-left: 5px;
+  }
+  
+  .sidebar-user-web .active-tab-selected {
+    background-color: #00C29B26;
+    color: #090909;
+  }
+  .sidebar-user-web ul a:hover {
+    background-color: #00C29B26;
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
+   }
+   .sidebar-user-web ul .not-active-tab-selected:hover {
+    background-color: #00C29B26;
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
+   }
+   .sidebar-user-web ul .active-tab-selected {
+    margin-bottom: 2px;
+    margin-top: 2px;
+    cursor: pointer;
+    color: #090909;
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
+   }
+   .sidebar-user-web ul .not-active-tab-selected {
+    margin-bottom: 2px;
+    margin-top: 2px;
+    cursor: pointer;
+    color: #090909;
+   }
+  
+  .sidebar-user-web .not-active-tab-selected .list-item-text{
+    color: #090909;
+  }
+  
+  .sidebar-user-web .list-item-icone{
+   min-width: 35px;
+  
+  }
+  .sidebar-user-web .active-tab-selected .list-item-icone{
+    color: #00C29B;
+  }
+  .sidebar-user-web .active-tab-selected .list-item-text{
+    color: #00C29B;
+  }
+  .sidebar-user-web .not-active-tab-selected .list-item-icone{
+    color: #090909;
+  }
+} */
+.sidebar-data-logo {
+  padding-left: 10px;
+  border-bottom: 1px solid #00000038;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  justify-content: center;
+}
+@media (max-width: 768px) {
+  .sidebar-data-logo {
+    padding: 8px;
+  }
+}
+.sidebar-logo {
+  width: 100%;
+}

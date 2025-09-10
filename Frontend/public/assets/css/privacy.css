@@ -1,0 +1,210 @@
+.privacy-policy-container {
+  margin-top: 10px;
+  padding: 10px;
+}
+
+.privacy-policy-title {
+  font-size: 32px;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.privacy-section,
+.notification-section {
+  /* background: #d9d9d930; */
+  border: 1px solid #00000038;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+/* Section Title */
+.section-title {
+  font-size: 18px;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+/* Privacy Item */
+.privacy-item,
+.notification-items {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.notification-items {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 36.57px;
+  text-align: left;
+}
+.privacy-item,
+.notification-items-push {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.notification-items-push {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 36.57px;
+  text-align: left;
+}
+@media (max-width: 600px) {
+  .notification-items {
+    font-size: 14px;
+  }
+}
+
+/* Privacy Question */
+.privacy-question {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 36.57px;
+  text-align: left;
+}
+@media (max-width: 600px) {
+  .privacy-question {
+    font-size: 14px;
+  }
+}
+
+/* Select Dropdown */
+.privacy-select {
+  border: 1px solid #00000038;
+  background: #ffffff;
+  width: 200px;
+  height: 40px;
+  border-radius: 5px;
+  padding: 5px;
+  font-size: 14px;
+}
+
+/* Notification Label */
+.notification-label {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 36.57px;
+  text-align: left;
+}
+@media (max-width: 600px) {
+  .notification-label {
+    font-size: 14px;
+  }
+}
+
+/* Switch */
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 34px;
+  height: 20px;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  transition: 0.4s;
+  border-radius: 20px;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 14px;
+  width: 14px;
+  left: 3px;
+  bottom: 3px;
+  background-color: white;
+  transition: 0.4s;
+  border-radius: 50%;
+}
+
+input:checked+.slider {
+  background-color: #00C29B;
+  /* Primary color */
+}
+
+input:checked+.slider:before {
+  transform: translateX(14px);
+}
+
+/* Additional Links */
+.additional-links {
+  padding-left: 53px;
+  font-weight: 600;
+  line-height: 36.57px;
+  text-align: left;
+}
+
+.link {
+  color: #00C29B;
+  cursor: pointer;
+  margin-bottom: 10px;
+  text-decoration: underline;
+  font-size: 16px;
+}
+
+.link:hover {
+  color: #00C29B;
+}
+
+.privacy-padd {
+  padding-left: 25px;
+  padding-right: 25px;
+}
+
+.select-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.select-wrapper select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  padding-right: 30px;
+}
+
+.select-wrapper::after {
+  content: "▼";
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+ @media (max-width: 600px) {
+    .privacy-item,
+    .notification-items {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .privacy-select {
+      width: 100%;
+    }
+    .privacy-item, .notification-items-push{
+      align-items: flex-start;
+    }
+    .privacy-padd {
+      padding-left: 10px;
+      padding-right: 10px;
+    }
+}

@@ -1,0 +1,3 @@
+export const FETCH_EVENT = "FETCH_EVENT";
+export const GET_EVENT_SUCCESS = "GET_EVENT_SUCCESS";
+export const GET_EVENT_FAILURE = "GET_EVENT_FAILURE";

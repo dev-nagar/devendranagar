@@ -1,0 +1,220 @@
+@media (min-width: 768px) {
+  .userProfileWrapper {
+    flex-wrap: nowrap !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .userProfileWrapper {
+    flex-direction: column;
+    align-items: center;
+    gap: 40px !important
+  }
+}
+
+.userProfileWrapper {
+  gap: 100px
+}
+
+.userProfilee {
+  display: flex;
+  gap: 20%;
+  align-items: center;
+  padding-left: 136px;
+  padding-top: 70px;
+  align-items: center;
+}
+
+.profilee {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.userprofilecss {
+  margin: 0;
+  font-family: 'Montserrat', 'Noto Sans', sans-serif !important;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0.00938em;
+  color: black;
+  /* font-size: 18px; */
+}
+
+.StyleName {
+  font-family: Montserrat;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 30.58px;
+  text-align: left;
+}
+
+.styleb1 {
+  background: #fff;
+  /* height: 46px; */
+  border: 1.54px solid #00000030;
+  font-family: 'Montserrat', 'Noto Sans', sans-serif !important;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0.00938em;
+  color: black;
+  font-size: 14px;
+}
+@media (max-width: 1024px) {
+  .styleb1 {
+    font-size: 14px;
+  }
+  .buttonContt {
+  margin-top: 0px !important;
+  }
+}
+
+.userProfilee2 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.buttonContt {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 15px;
+  padding-bottom: 10px;
+}
+
+.buttonContt button {
+  border-radius: 10px;
+}
+
+.userProfilee2Cont {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.styleFrnds {
+  font-family: "Montserrat";
+  font-size: 19.79px;
+  font-weight: 500;
+  text-align: left;
+  text-underline-position: from-font;
+}
+
+.styleFollowers {
+  font-size: 18px;
+}
+
+.taFriendsContb {
+  width: 200px;
+}
+
+.styleFollowers {
+  margin-left: 10px;
+}
+
+.StyleNameee {
+  font-family: Montserrat;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 33.88px;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+}
+
+.stylePara {
+  align-items: center;
+  display: contents;
+  margin: 0;
+  font-family: 'Montserrat', 'Noto Sans', sans-serif !important;
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: 0.00938em;
+  color: grey;
+  font-size: 18px;
+}
+
+.stylefrnds2 {
+  font-family: Montserrat;
+  font-size: 18.79px;
+  font-weight: 500;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+}
+
+.styleParaa {
+  font-family: Montserrat;
+  font-size: 19.22px;
+  font-weight: 500;
+  line-height: 31.96px;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+}
+
+.iconCont {
+  display: flex;
+  justify-content: center;
+  gap: 20%;
+  padding: 20px;
+}
+
+.card-producttt {
+  margin-top: 10px;
+  margin-left: 10px;
+}
+
+.VideoCont {
+  width: 100%;
+  height: 480px;
+  gap: 0px;
+  opacity: 0px;
+  position: relative;
+}
+
+.videoIcoon {
+  position: absolute;
+  top: 5%;
+  right: 5%;
+  color: rgb(238, 211, 211);
+  font-size: 20px;
+  width: 90%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.userContt {
+  width: 60px;
+  height: 60px;
+  background-color: #f9e12c;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: black;
+}
+
+.stylevIcon {
+  font-size: 20px;
+  color: white;
+  /* Customize as needed */
+}
+
+@media (min-width: 320px) and (max-width: 768px) {
+  .userProfilee {
+    display: flex;
+    gap: 20%;
+    flex-direction: column;
+    padding-left: 0px;
+    justify-content: center;
+  }
+
+  .userProfilee2Cont {
+    /* padding-top: 41px; */
+  }
+}

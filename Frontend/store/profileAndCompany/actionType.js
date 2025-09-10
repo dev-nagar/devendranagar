@@ -1,0 +1,7 @@
+// Report/Block/Clear 
+export const ADD_REPORT_PRO_USER = "ADD_REPORT_PRO_USER";
+export const ADD_BLOCK_PRO_USER = "ADD_BLOCK_PRO_USER";
+export const ADD_CLEARALL_PRO_USER = "ADD_CLEARALL_PRO_USER";
+
+// upload image
+export const ADD_CHATAPP_UPLOAD_MEDIA_PRO_USER = "ADD_CHATAPP_UPLOAD_MEDIA_PRO_USER";
